@@ -3,28 +3,28 @@
 class Tlschecker < Formula
   desc "TLS/SSL certificate checker: expiry, chain, revocation and grade"
   homepage "https://github.com/jbovet/tlschecker"
-  version "3.1.0"
+  version "3.2.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/jbovet/tlschecker/releases/download/v3.1.0/tlschecker-macos-aarch64.tar.gz"
-      sha256 "121f608c75d05eb1512980863848d2b2f1290023ceff6771d1507e4d200125e4"
+      url "https://github.com/jbovet/tlschecker/releases/download/v3.2.0/tlschecker-macos-aarch64.tar.gz"
+      sha256 "421ce156708d73858baa3655da049db0063c5ba5f3df2174e17d8f9a36925689"
     end
     on_intel do
-      url "https://github.com/jbovet/tlschecker/releases/download/v3.1.0/tlschecker-macos-x86_64.tar.gz"
-      sha256 "f404c46d4f95545381651018f115dbdf527850220652a61faad638e11e0abb6b"
+      url "https://github.com/jbovet/tlschecker/releases/download/v3.2.0/tlschecker-macos-x86_64.tar.gz"
+      sha256 "ecba599cc7e4ef50ee33ab40dbd16cb16d6e1498b42b3e88b0e3191a68761259"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jbovet/tlschecker/releases/download/v3.1.0/tlschecker-linux-aarch64.tar.gz"
-      sha256 "6c0ef4d63afe9d38360fc44e76deaa14ecca21d8cd3e95d07a1f2a63d1002dd6"
+      url "https://github.com/jbovet/tlschecker/releases/download/v3.2.0/tlschecker-linux-aarch64.tar.gz"
+      sha256 "31df449c5f06008b43159ff6241c21a8f04675dcf569fd1be00dd70e53b97772"
     end
     on_intel do
-      url "https://github.com/jbovet/tlschecker/releases/download/v3.1.0/tlschecker-linux-x86_64.tar.gz"
-      sha256 "37e907b146622a2bb6db50f741ef5996cbf6fe6d2bd8226c2bcc898beab4159b"
+      url "https://github.com/jbovet/tlschecker/releases/download/v3.2.0/tlschecker-linux-x86_64.tar.gz"
+      sha256 "3abae55c96c840a22b94eb26fdc4dfd7be4575572ea7f11e7859de40231b97ee"
     end
   end
 
